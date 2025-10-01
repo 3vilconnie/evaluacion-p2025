@@ -12,6 +12,7 @@ html {
 
 body {
   font-size: 1.6rem;
+  background: url('../img/background.jpg') center fixed;
 }
 
 img {
@@ -19,4 +20,165 @@ img {
 }
 
 
+header{
+  display: flex;
+  background-color: black;
+  margin: 0 20rem;
+  padding: 0 2rem;
+}
 
+.logo{
+  color: white;
+  font-size: 4.5rem;
+  font-weight: bold;
+}
+
+header > ul{
+  display: flex;
+  justify-content: end;
+  width: 100%;
+}
+
+header > ul > li{
+  display: inline-flex;
+  
+}
+
+header > ul > li > a{
+  color: white;
+  font-size: 2rem;
+  margin: 0 2rem;
+  text-decoration: none;
+}
+
+section{
+  background-color: white;
+  flex-basis: 75%;
+}
+section > h2{
+  font-weight: bold;
+  text-align: center;
+}
+
+section > article{
+  display: inline-flex;
+}
+
+figure{
+  margin: 0.5rem;
+  width: 70%;
+  flex-basis: 25%;
+}
+
+figure > img{
+  object-fit: cover;
+  height: 30rem;
+}
+
+aside{
+  background-color: white;
+  flex-basis: 25%;
+}
+aside > h2{
+  text-align: center;
+}
+aside > ul{
+  list-style: none;
+}
+
+aside > ul > li > img{
+  height: 7rem;
+  width: 5rem;
+  border: 1px solid #CCC;
+  object-fit: cover;
+}
+
+aside > ul > li{
+  border-bottom: 1px solid #DDD;
+  padding: 1rem 0;
+}
+
+main{
+  margin: 0 20rem;
+}
+.cont{
+  display: inline-flex;
+}
+.blog{
+  background-color: white;
+  padding: 1rem 3rem;
+}
+
+.blog > h2{
+  text-align: center;
+}
+
+.com{
+  display: inline-flex;
+  background-color: lightcyan;
+  border-radius: .9rem;
+  height: 40rem;
+  margin: 1rem 0;
+}
+
+.content{
+  padding: 2rem;
+}
+footer{
+  background-color: black;
+  color: #EEE;
+
+}
+
+footer > h4{
+  font-size: 2.4rem;
+  letter-spacing: 0.05rem;
+}
+footer a{
+  color: inherit;
+  text-decoration: none;
+}
+footer a:hover{
+  border-bottom: 1px solid #CCC;
+}
+
+.conta{
+  display: inline-flex;
+  padding: 2rem;
+}
+
+.conta > .descripcion{
+  flex-basis: 25%;
+}
+
+.conta > address{
+  flex-basis: 25%;
+}
+
+.conta > .sucursal{
+  flex-basis: 25%;
+}
+
+.conta > nav{
+  flex-basis: 25%;
+}
+
+.derechos{
+  border-top: 1px solid #222;
+  padding: 0 1rem;
+}
+.derechos > p{
+  display: inline-block;
+}
+ul{
+  list-style: none;
+}
+.derechos > ul{
+  display: inline-block;
+  text-align: right;
+  margin-left: 50%;
+}
+.derechos > ul > li{
+  display: inline-block;
+  margin: 0 1rem;
+}
