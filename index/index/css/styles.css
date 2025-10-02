@@ -182,3 +182,43 @@ ul{
   display: inline-block;
   margin: 0 1rem;
 }
+
+.about{
+  font-size: 1.6rem;
+  line-height: 1.6rem;
+  text-align: center;
+  background-color: white;
+  padding: 2rem;
+}
+
+.about > h2{
+  text-align: center;
+}
+
+.contact{
+  background-color: white;
+  padding: 2rem;
+  justify-content: center;
+}
+
+.contact h2{
+  text-align: center;
+}
+
+.contact > .form_contact > form{
+  display: flex;
+  width: 40rem;
+  flex-direction: column;
+}
+
+.form_contact{
+  display: flex;
+  justify-content: center;
+}
+
+.form_contact > form > button{
+  background-color: black;
+  color: white;
+  margin-top: 1rem;
+  border-radius: 0.5rem;
+}
